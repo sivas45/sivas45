@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi I'm Siva 
 
-<!--
-**sivas45/sivas45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Electronics and Communication Engineering Student**  
+💻 **Aspiring Full Stack Developer**  
+🚀 Passionate about building interactive web applications  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### 💡 Languages
+<img src="https://skillicons.dev/icons?i=java,python,javascript,mysql" />
+
+---
+
+### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+---
+
+### ⚙️ Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+---
+
+## 🌱 Currently Learning
+
+- ⚛️ Advanced React.js  
+- 🧠 Full Stack Web Development 
+
+---
+
+## 📫 Connect With Me
+
+🔗 LinkedIn: [Siva S](https://www.linkedin.com/in/siva-s45)  
+📧 Email: **sivasankaran1704@gmail.com**
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy photography and playing cricket, which help me stay creative and active.
+
+## 🚀 “Code, Learn, Build, Repeat”
